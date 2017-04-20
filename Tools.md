@@ -20,6 +20,11 @@ The [Twitter Widget](https://dev.twitter.com/web/embedded-timelines) displays th
 ## Namecheap
 [Namecheap](https://www.namecheap.com/)provides URLs. Using a personalized URL makes it easier and more professional to advertise the webpage. A free domain name was provided by Namecheap for Education. The website is hosted on Github Pages. We use that URL to redirect the user to the Github Pages.  
 ## DataTables
-[DataTables](https://datatables.net/) is a jQuery library that provides search, sort and pagination functionality to existing tables. The DataTable's plug-in is used on the tables for the main Game, Publisher and Platform pages to allow users to sort and search easily. 
-
+[DataTables](https://datatables.net/) is a jQuery library that provides search, sort and pagination functionality to existing tables. The DataTable's plug-in is used on the tables for the main Game, Publisher and Platform pages to allow users to sort and search easily.   
+## DigitalOcean
+[DigitalOcean](https://www.digitalocean.com/)    
+## Python & Flask
+<Put stuff here>    
+## PlanningPoker
+[PlanningPoker](https://www.planningpoker.com/)
 ***
