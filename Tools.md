@@ -26,6 +26,6 @@ The [Twitter Widget](https://dev.twitter.com/web/embedded-timelines) displays th
 ## Python & Flask
 [Python](https://www.python.org/) [Flask](http://flask.pocoo.org/)  
 ## PlanningPoker    
-[PlanningPoker](https://www.planningpoker.com/)    
+[PlanningPoker](https://www.planningpoker.com/) is a free online planning poker site that provided the team a platform to conduct difficulty estimations for application functionalities. This should have been used before the team began working on the project; however, because this project is an extension of the previous 2 projects (IDB 1 & IDB 2), the planning poker estimation stage was conducted after the project had begun. Thus, our difficulty estimations for some of the user stories are not truthful to the Agile methodology. However, other user stories are.    
 
 ***
