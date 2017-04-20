@@ -25,6 +25,7 @@ The [Twitter Widget](https://dev.twitter.com/web/embedded-timelines) displays th
 [DigitalOcean](https://www.digitalocean.com/)    
 ## Python & Flask
 <Put stuff here>    
-## PlanningPoker
-[PlanningPoker](https://www.planningpoker.com/)
+## PlanningPoker    
+[PlanningPoker](https://www.planningpoker.com/)    
+
 ***
