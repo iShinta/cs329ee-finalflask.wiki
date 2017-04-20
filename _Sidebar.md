@@ -22,4 +22,4 @@
   * [DigitalOcean](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools#digitalocean)
   * [Flask](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools#python--flask)
   * [PlanningPoker](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools#planningpoker)
-* [Critique] (https://github.com/iShinta/cs329ee-finalflask/wiki/Critique)
+* [Critique](https://github.com/iShinta/cs329ee-finalflask/wiki/Critique)
