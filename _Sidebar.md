@@ -17,3 +17,6 @@
   * [Twitter](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools#twitter-widget)
   * [Namecheap](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools#namecheap)
   * [DataTables](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools#datatables)
+  * [DigitalOcean](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools#digitalocean)
+  * [Flask](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools#python--flask)
+  * [PlanningPoker](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools#planningpoker)
