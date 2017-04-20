@@ -22,9 +22,9 @@ The [Twitter Widget](https://dev.twitter.com/web/embedded-timelines) displays th
 ## DataTables
 [DataTables](https://datatables.net/) is a jQuery library that provides search, sort and pagination functionality to existing tables. The DataTable's plug-in is used on the tables for the main Game, Publisher and Platform pages to allow users to sort and search easily.   
 ## DigitalOcean
-[DigitalOcean](https://www.digitalocean.com/)    
+[DigitalOcean](https://www.digitalocean.com/) is used in our third phase to host our website. Ideally Digital Ocean can be used for web applications and can change and store data dynamically. Since it is cloud based, the team can scale our "droplets" (Digital Ocean's phrase for servers) based on our needs. Digital Ocean provides it's own console for users to manage their servers or users can SSH into the server. We foudn that it was best to SSH into the server directly instead of using Digital Ocean's console. The console had long lag times between input and execution of commands and we found it smoother to use SSH. 
 ## Python & Flask
-[Python](https://www.python.org/) [Flask](http://flask.pocoo.org/)  
+[Flask](http://flask.pocoo.org/) is a web framework developed for [Python](https://www.python.org/).Flask is very versatile and allows users to test their applications locally before deploying to a web server such as Digital Ocean.  For the final phase of our project we used Flask to redirect users to the correct page they were seeking. The team wrote an app.py file that is located in our root folder. The app.py file contains a function for each page that a user can access. 
 ## PlanningPoker    
 [PlanningPoker](https://www.planningpoker.com/) is a free online planning poker site that provided the team a platform to conduct difficulty estimations for application functionalities. This should have been used before the team began working on the project; however, because this project is an extension of the previous 2 projects (IDB 1 & IDB 2), the planning poker estimation stage was conducted after the project had begun. Thus, our difficulty estimations for some of the user stories are not truthful to the Agile methodology. However, other user stories are.    
 
