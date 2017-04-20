@@ -7,3 +7,4 @@
 [JavaScript](https://github.com/iShinta/cs329ee-finalflask/wiki/JavaScript)
 
 [Tools](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools)
+* [Slack](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools#slack)
