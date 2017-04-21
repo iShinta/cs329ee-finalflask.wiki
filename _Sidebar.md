@@ -2,7 +2,6 @@
 
 * [Introduction](https://github.com/iShinta/cs329ee-finalflask/wiki/Introduction)
   * [Use Cases](https://github.com/iShinta/cs329ee-finalflask/wiki/Introduction#use-cases-diagram)
-  * [Agile](https://github.com/iShinta/cs329ee-finalflask/wiki/Introduction#agile--planningpoker)
 
 * [CSS Design](https://github.com/iShinta/cs329ee-finalflask/wiki/CSS-Design)
 
