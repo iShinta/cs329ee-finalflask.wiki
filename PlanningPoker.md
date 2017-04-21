@@ -13,10 +13,12 @@ Once each team member has voted, the votes are averaged and then rounded up to t
 The team agreed that these two particular stories with a score of 3 were the easiest:
 * As a user, I can navigate from the Home Page to any table pages
 * As a user, I can read correct information about Games/Platforms/Publishers
-These two are the easiest because they only a few HTML tags.
+These two are the easiest because they only a few HTML tags. These stories received low scores also because these have already been implemented in previous versions. For example, Story 8 "As a user I can play videos on game information pages" is not different from the previous version hosted on Github and the current version using the Flask framework.
 
 The team agreed this story was the hardest with a score of 55:
 * As a developer, I can migrate static pages to python Flask. 
-The team decided that this was the hardest story to implement because all team members have no previous experience with Flask. 
+The team decided that this was the hardest story to implement because all team members have no previous experience with Flask. Additionally, some stories with higher estimates are not necessarily difficult, but time-consuming because we had to implement the new Flask framework for the links to work. For example, Story 5 "As a user, I can navigate from the individual information pages to the table pages" required time to update the link addresses and app.py to fit the Flask framework.
+
+Our estimates were fairly accurate; however, because the scale of the project is so limited (only 2 weeks) the estimates should be more or less on point. 
 
 The team used Planning Poker in the last phase of the game; however, in our future projects we would like to use it at the beginning to plan more effectively. 
