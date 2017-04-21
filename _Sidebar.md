@@ -9,6 +9,9 @@
 * [JavaScript](https://github.com/iShinta/cs329ee-finalflask/wiki/JavaScript)
 
 * [PlanningPoker Game](https://github.com/iShinta/cs329ee-finalflask/wiki/PlanningPoker)
+  * [Agile](https://github.com/iShinta/cs329ee-finalflask/wiki/PlanningPoker#agile)
+  * [Game Description](https://github.com/iShinta/cs329ee-finalflask/wiki/PlanningPoker#game-description)
+  * [Game Results](https://github.com/iShinta/cs329ee-finalflask/wiki/PlanningPoker#game-results)
 * [Tools](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools)
   * [Slack](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools#slack)
   * [Github](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools#github)
