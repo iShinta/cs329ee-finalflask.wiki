@@ -8,7 +8,7 @@
 
 * [JavaScript](https://github.com/iShinta/cs329ee-finalflask/wiki/JavaScript)
 
-* [Planning Poker Game Results](https://github.com/iShinta/cs329ee-finalflask/wiki/Planning-Poker)
+* [PlanningPoker Game](https://github.com/iShinta/cs329ee-finalflask/wiki/Planning-Poker)
 * [Tools](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools)
   * [Slack](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools#slack)
   * [Github](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools#github)
