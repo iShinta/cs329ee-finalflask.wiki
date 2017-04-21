@@ -7,7 +7,7 @@
 * [CSS Design](https://github.com/iShinta/cs329ee-finalflask/wiki/CSS-Design)
 
 * [JavaScript](https://github.com/iShinta/cs329ee-finalflask/wiki/JavaScript)
-
+*[Planning Poker Game Results](https://github.com/iShinta/cs329ee-finalflask/wiki/Planning-Poker)
 * [Tools](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools)
   * [Slack](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools#slack)
   * [Github](https://github.com/iShinta/cs329ee-finalflask/wiki/Tools#github)
